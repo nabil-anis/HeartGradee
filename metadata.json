@@ -1,0 +1,8 @@
+{
+  "name": "Remix: HeartGrade QRISK3",
+  "description": "A high-fidelity cardiovascular risk assessment tool featuring an OLED Black aesthetic. Combines clinical rigor with a minimal, high-contrast UI, featuring pure black backgrounds and sharp data visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
